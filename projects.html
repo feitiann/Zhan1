@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>项目 - 詹飞天</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+  <script defer src="script.js"></script>
+</head>
+<body class="projects">
+  
+<nav class="nav">
+  <a href="index.html" data-lang-zh="首页" data-lang-en="Home" data-lang-de="Startseite">首页</a>
+  <a href="sitemap.html" data-lang-zh="网站地图" data-lang-en="Sitemap" data-lang-de="Seitenübersicht">网站地图</a>
+  <a href="about.html" data-lang-zh="关于我" data-lang-en="About Me" data-lang-de="Über mich">关于我</a>
+  <a href="projects.html" data-lang-zh="项目" data-lang-en="Projects" data-lang-de="Projekte">项目</a>
+  <a href="contact.html" data-lang-zh="联系" data-lang-en="Contact" data-lang-de="Kontakt">联系</a>
+  <select id="langSelect">
+    <option value="zh">中文</option>
+    <option value="en">English</option>
+    <option value="de">Deutsch</option>
+  </select>
+</nav>
+
+  <section class="section fade-in-section">
+    
+<h2 data-lang-zh="项目" data-lang-en="Projects" data-lang-de="Projekte">项目</h2>
+<ul>
+  <li onclick="openImage('assets/hydrogen-car.jpg')" style="cursor:pointer; color:#007BFF;">
+    氢能源车数据传输 Dashboard 设计 (点击查看图片)
+  </li>
+  <li>自制无人机及维护维修</li>
+</ul>
+<div id="imgModal" class="modal">
+  <span class="close" onclick="closeImage()">&times;</span>
+  <img class="modal-content" id="modalImage">
+</div>
+
+    <footer class="footer">© 2025 Feitian Zhan</footer>
+  </section>
+</body>
+</html>
